@@ -20,7 +20,7 @@
   },
   "dependencies": {
     "svelte-themes": "^2.0.10",
-    "temporal-polyfill": "^1.0.8"
+    "temporal-polyfill": "^1.0.9"
   },
   "devDependencies": {
     "@commitlint/cli": "^21.3.0",
