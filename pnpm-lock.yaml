@@ -192,6 +192,9 @@ importers:
         specifier: ^1.0.9
         version: 1.0.9
     devDependencies:
+      '@cloudflare/config':
+        specifier: 1.0.0-rc.8
+        version: 1.0.0-rc.8
       '@commitlint/cli':
         specifier: ^21.3.0
         version: 21.3.0(conventional-commits-parser@7.1.2)(typescript@6.0.3)

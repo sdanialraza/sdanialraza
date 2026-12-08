@@ -23,6 +23,7 @@
     "temporal-polyfill": "^1.0.9"
   },
   "devDependencies": {
+    "@cloudflare/config": "1.0.0-rc.8",
     "@commitlint/cli": "^21.3.0",
     "@commitlint/config-angular": "^21.3.0",
     "@iconify-json/fa6-brands": "^1.2.6",
