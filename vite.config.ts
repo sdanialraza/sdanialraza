@@ -8,12 +8,7 @@ import { defineConfig } from "vite";
 export default defineConfig({
   plugins: [
     sveltekit({
-      adapter: adapter({
-        routes: {
-          include: ["/*"],
-          exclude: ["<all>"],
-        },
-      }),
+      adapter: adapter(),
       preprocess: vitePreprocess(),
     }),
     tailwindcss(),

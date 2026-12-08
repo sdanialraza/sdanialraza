@@ -12,3 +12,6 @@
 
 # wrangler
 /.wrangler
+
+# cloudflare
+/.cloudflare
